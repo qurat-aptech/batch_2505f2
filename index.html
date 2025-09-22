@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>class 1</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+
+</head>
+<body >
+<div id="loader" class="text-center" style="margin-top:50px;">
+  <div class="spinner-border" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+</div>
+
+<div id="pageContent" style="display:none;">
+
+  <nav class="navbar navbar-expand-lg navbar-light ">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><img src="logo.png" ></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav  me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Flavors
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="#">Classic</a></li>
+                  <li><a class="dropdown-item" href="#">Chocolate Variations</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Our Story</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" >Offer</a>
+              </li>
+            </ul>
+            <form class="d-flex">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+              <button class="btn btn-outline-dark">Search</button>
+            </form>
+          </div>
+        </div>
+    </nav>
+
+    <div class="container">
+      <img src="banner.jpg" class="img-fluid" style="border-radius: 20px;">
+    </div>
+  
+   <div class="container mt-5 mb-5">
+    <div class="row">
+      <div class="col-md-4 text-center">
+        <div class="card">
+         <div class="card-body">
+          <img src="/images/pexels-chetanvlad-1752506.jpg"  class="img-fluid mx-auto d-block" >
+          <div class="card-title text-center">
+            <h5>Pistachio Swirl</h5>
+          </div>
+        <a class="btn btn-outline-dark" data-bs-target="#box1" data-bs-toggle="modal">SHOP</a>
+        </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4 text-center">
+        <div class="card">
+         <div class="card-body">
+          <img src="/images/pexels-bekirdonmeez-1233258.jpg"  class="img-fluid mx-auto d-block" >
+          <div class="card-title text-center">
+            <h5>Choco Swirl</h5>
+          </div>
+          <button class="btn btn-outline-dark" >SHOP</button>
+        </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 text-center">
+        <div class="card">
+         <div class="card-body">
+          <img src="/images/pexels-david-disponett-1118410-2161624.jpg"  class="img-fluid mx-auto d-block" >
+          <div class="card-title text-center">
+            <h5>Vanilla Swirl</h5>
+          </div>
+          <button class="btn btn-outline-dark">SHOP</button>
+        </div>
+        </div>
+      </div>
+    </div>
+   </div> 
+  
+
+<div class="container-fluid">
+  <div class="row" >
+    <div class="col-md-12">
+      <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" >
+          <img src="../images/banner.jpg" class="d-block w-100" >
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Summer</h5>
+            <p>Some representative placeholder content for the first slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="../images/pexels-alisha-mishra-579430-1343504.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Chocolate</h5>
+            <p>Some representative placeholder content for the second slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="../images/pexels-chetanvlad-1752506.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Pista</h5>
+            <p>Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+   <div class="container mt-5 mb-5">
+    <div class="row">
+      <div class="col-md-12">
+        <table class="table table-striped table-bordered table-hover table-info text-center" >
+         <thead>
+          <tr>
+            <th>S.NO</th>
+            <th>FLAVORS</th>
+            <th>PRICE</th>
+            <th>IMAGES</th>
+          </tr>
+         </thead>
+
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Vanilla Bliss</td>
+              <td>Rs.500</td>
+             <td><img src="../images/pexels-alisha-mishra-579430-1343504.jpg" class="img-fluid" width="100" height="100"></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Strawberry Swirl</td>
+              <td>Rs.500</td>
+ <td><img src="../images/pexels-alisha-mishra-579430-1343504.jpg" class="img-fluid" width="100" height="100"></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Butterscotch Delight</td>
+              <td>Rs.500</td>
+ <td><img src="../images/pexels-alisha-mishra-579430-1343504.jpg" class="img-fluid" width="100" height="100"></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Choco Fudge Fantasy</td>
+              <td>Rs.500</td>
+ <td><img src="../images/pexels-alisha-mishra-579430-1343504.jpg" class="img-fluid" width="100" height="100"></td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Choco Lava Swirl</td>
+              <td>Rs.500</td>
+ <td><img src="../images/pexels-alisha-mishra-579430-1343504.jpg" class="img-fluid" width="100" height="100"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+   </div>
+
+
+<div class="modal" id="box1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1>Title</h1>
+        <button class="btn-close" data-bs-toggle="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-md-12">
+            <img src="../images/pexels-alisha-mishra-579430-1343504.jpg" class="img-fluid">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum aperiam dignissimos unde error laudantium consequuntur voluptatum labore autem quisquam amet velit, sunt saepe vitae cumque laboriosam minus, debitis at ullam.</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-dark" data-bs-toggle="modal">close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .banner1
+  {
+    background-image: url(../images/canvabanner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+</style>
+
+
+<div class="container-fluid mt-5 mb-5 banner1" style="height: 300px;">
+  <div class="row">
+    <div class="col-md-12"></div>
+  </div>
+</div>
+
+
+<div class="container mt-5 mb-5">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" style="background-color: #acdee5; color: antiquewhite;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+       Are your ice creams made with natural ingredients?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Yes, our ice creams are made with fresh and natural ingredients without using artificial flavors or preservatives.</strong>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Accordion Item #2
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the second item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Accordion Item #3
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasExampleLabel">SUMMER SALE</h5>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="row">
+      <div class="col-md-6">
+         <div class="card">
+         <div class="card-body">
+          <img src="/images/pexels-chetanvlad-1752506.jpg"  class="img-fluid mx-auto d-block" >
+          <div class="card-title text-center">
+            <h5>Pistachio Swirl</h5>
+            <h6><del>Rs.600</del>Rs.400</h6>
+           
+          </div>
+        <a class="btn btn-outline-dark" data-bs-target="#box1" data-bs-toggle="modal">SHOP</a>
+        </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+         <div class="card">
+         <div class="card-body">
+          <img src="/images/pexels-chetanvlad-1752506.jpg"  class="img-fluid mx-auto d-block" >
+          <div class="card-title text-center">
+            <h5>Pistachio Swirl</h5>
+          </div>
+        <a class="btn btn-outline-dark" data-bs-target="#box1" data-bs-toggle="modal">SHOP</a>
+        </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</div>
+</div>
+
+<script>
+  window.onload = function() {
+    document.getElementById("loader").style.display = "none";
+    document.getElementById("pageContent").style.display = "block";
+  }
+</script>
+</body>
+</html>
